@@ -1,0 +1,16 @@
+# Local credentials and login artifacts (sensitive, never commit)
+accounts.json
+accounts.json.*
+overrides.json
+login.json
+qr*.png
+qr*.svg
+
+# Non-public project records
+CHANGELOG.md
+.workbuddy/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
