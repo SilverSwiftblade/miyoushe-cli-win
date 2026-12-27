@@ -1,0 +1,21 @@
+NOTICE
+
+This project is derived from the DSH plugin in
+https://github.com/chulingshang/miyoushe-checkin , whose README declares
+the MIT License.
+
+Upstream project: chulingshang/miyoushe-checkin
+  https://github.com/chulingshang/miyoushe-checkin
+  Source directory: dsh-miyoushe-checkin/
+
+Modifications made in this project:
+  - Removed the Cordis/DSH framework dependency; converted into a standalone
+    Windows CLI running on Node.js 18.14+ with zero external dependencies.
+  - Replaced DSH credential storage with local JSON files, supporting
+    multiple accounts.
+  - Added the Windows launcher chain (miyoushe.bat -> miyoushe.ps1 -> miyoushe.js),
+    structured diagnostics (diag), API self-check (checkapi), and scheduled
+    task support.
+  - Removed phone SMS verification login functionality.
+
+This project is distributed under the MIT License; see LICENSE for details.
